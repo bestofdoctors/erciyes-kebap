@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erciyes Kebap Lahmacun · Hasköy, Beyoğlu · 2010'dan beri</title>
+<meta name="description" content="Haliç'te Kayseri usulü: taş fırın lahmacun, ocakbaşı kebap, Kayseri yağlaması ve mantısı. Hasköy, Rahmi M. Koç Müzesi arkası. 0212 238 58 36">
+<meta property="og:title" content="Erciyes Kebap Lahmacun · 2010'dan beri">
+<meta property="og:description" content="Haliç'te Kayseri usulü. Taş fırın ve ocakbaşı, Hasköy / Beyoğlu.">
+<meta property="og:image" content="img/firin.jpg">
+<meta name="theme-color" content="#0b1424">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Erciyes Kebap Lahmacun","servesCuisine":["Kebap","Lahmacun","Kayseri mutfağı"],"foundingDate":"2010","telephone":"+902122385836","address":{"@type":"PostalAddress","streetAddress":"Piripaşa Mah. Müze Sok. No:26/B","addressLocality":"Beyoğlu","addressRegion":"İstanbul","addressCountry":"TR"},"openingHours":"Mo-Sa 10:00-21:00","sameAs":["https://www.instagram.com/erciyes.kebap/"]}
+</script>
+<style>
+:root{
+  --gece:#0b1424; --gece2:#111d33; --lacivert:#1d2f52; --koz:#ff6a1a; --alev:#ffb347;
+  --krem:#f6ead8; --soluk:#a9b4c8; --cizgi:rgba(246,234,216,.12);
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--gece);color:var(--krem);font-family:var(--sans);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+
+/* ---------- sekme çubuğu ---------- */
+.sekmeler{position:fixed;z-index:50;left:50%;bottom:14px;transform:translateX(-50%);
+  display:flex;gap:2px;padding:5px;border-radius:999px;background:rgba(11,20,36,.78);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--cizgi);
+  box-shadow:0 12px 40px rgba(0,0,0,.5);max-width:calc(100vw - 16px)}
+.sekmeler a{position:relative;z-index:1;padding:9px 13px;border-radius:999px;font-size:13px;font-weight:800;
+  letter-spacing:.01em;color:var(--soluk);white-space:nowrap;transition:color .25s}
+.sekmeler a.aktif{color:#1a0d02}
+.sekmeler .hap{position:absolute;z-index:0;top:5px;bottom:5px;left:0;width:0;border-radius:999px;
+  background:linear-gradient(135deg,var(--alev),var(--koz));transition:transform .35s cubic-bezier(.3,1.3,.5,1),width .35s cubic-bezier(.3,1.3,.5,1)}
+@media(min-width:800px){.sekmeler{bottom:auto;top:16px}.sekmeler a{padding:10px 20px;font-size:14px}}
+
+/* ---------- giriş ---------- */
+.giris{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:90px 22px 120px;overflow:hidden;perspective:1200px}
+.giris .arka{position:absolute;inset:-8%;background:url(img/firin.jpg) center/cover;filter:saturate(1.1) brightness(.5);will-change:transform}
+.giris::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse at 50% 35%,rgba(255,106,26,.22),transparent 55%),
+  linear-gradient(180deg,rgba(11,20,36,.5) 0%,rgba(11,20,36,.35) 45%,var(--gece) 100%)}
+#koz{position:absolute;inset:0;z-index:1;pointer-events:none}
+.giris .ic{position:relative;z-index:2;transform-style:preserve-3d;will-change:transform}
+.logo{width:132px;height:132px;border-radius:50%;margin:0 auto 26px;box-shadow:0 0 0 4px rgba(246,234,216,.14),0 24px 60px rgba(0,0,0,.6);transform:translateZ(60px)}
+.ust{font-size:12px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--alev)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(46px,12.5vw,128px);line-height:.92;letter-spacing:-.03em;margin:14px 0 18px;text-wrap:balance}
+h1 em{font-style:italic;font-weight:500;color:var(--alev)}
+.alt{max-width:34ch;margin:0 auto 30px;color:#e3d6c2;font-size:clamp(16px,2.2vw,20px)}
+.dugmeler{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.dugme{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:999px;font-weight:800;font-size:15px;transition:transform .2s,box-shadow .2s}
+.dugme.ates{background:linear-gradient(135deg,var(--alev),var(--koz));color:#1a0d02;box-shadow:0 10px 30px rgba(255,106,26,.4)}
+.dugme.cam{border:1px solid rgba(246,234,216,.35);background:rgba(246,234,216,.06)}
+.dugme:hover{transform:translateY(-2px)}
+.kaydir{position:absolute;z-index:2;bottom:84px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--soluk)}
+.kaydir::after{content:"";display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(var(--alev),transparent);animation:damla 1.8s infinite}
+@keyframes damla{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(min-width:800px){.kaydir{bottom:28px}}
+
+/* ---------- 3D tünel ---------- */
+.tunel{position:relative}
+.sahne{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1100px;perspective-origin:50% 46%;
+  background:radial-gradient(ellipse at 50% 50%,#16264a 0%,var(--gece) 70%)}
+.dunya{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.kart{position:absolute;left:50%;top:46%;width:min(62vw,400px);aspect-ratio:4/5;margin:calc(min(62vw,400px)*-0.625) 0 0 calc(min(62vw,400px)*-0.5);
+  border-radius:22px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px rgba(246,234,216,.12);will-change:transform,opacity;backface-visibility:hidden}
+.kart img{width:100%;height:100%;object-fit:cover}
+.kart::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(255,255,255,.16),transparent 35%)}
+.yazi{position:absolute;z-index:5;left:0;right:0;bottom:84px;padding:0 22px;text-align:center;pointer-events:none}
+.yazi .no{font-family:var(--serif);font-style:italic;color:var(--alev);font-size:15px}
+.yazi h2{font-family:var(--serif);font-weight:900;font-size:clamp(34px,8vw,68px);line-height:1;letter-spacing:-.02em;margin:4px 0 8px;text-shadow:0 4px 30px rgba(0,0,0,.8)}
+.yazi p{max-width:38ch;margin:0 auto;color:#e3d6c2;font-size:15px;text-shadow:0 2px 16px rgba(0,0,0,.9)}
+.yazi>div{transition:opacity .35s,transform .35s}
+.yazi.degis>div{opacity:0;transform:translateY(14px)}
+.ilerleme{position:absolute;z-index:5;top:22px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
+.ilerleme i{width:22px;height:3px;border-radius:3px;background:rgba(246,234,216,.2);transition:background .3s,width .3s}
+.ilerleme i.on{background:var(--koz);width:36px}
+@media(min-width:800px){.yazi{bottom:54px}.ilerleme{top:84px}}
+
+/* ---------- ortak bölüm ---------- */
+.bolum{padding:96px 22px;max-width:1080px;margin:0 auto}
+.baslik{font-family:var(--serif);font-weight:900;font-size:clamp(38px,8vw,76px);line-height:.98;letter-spacing:-.025em;margin:10px 0 14px;text-wrap:balance}
+.baslik em{font-style:italic;font-weight:500;color:var(--alev)}
+.aciklama{color:var(--soluk);max-width:52ch;margin-bottom:34px}
+
+/* ---------- menü ---------- */
+.kategori{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px;scrollbar-width:none}
+.kategori::-webkit-scrollbar{display:none}
+.kategori button{flex:none;font:800 14px var(--sans);padding:11px 18px;border-radius:999px;border:1px solid var(--cizgi);background:transparent;color:var(--soluk);cursor:pointer;transition:.25s}
+.kategori button[aria-selected=true]{background:var(--krem);color:var(--gece);border-color:var(--krem)}
+.pano-sarici{perspective:1400px}
+.pano{display:grid;gap:0;background:var(--gece2);border:1px solid var(--cizgi);border-radius:24px;overflow:hidden;transform-origin:50% 0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.pano.don{transform:rotateX(-70deg);opacity:0}
+.pano .gorsel{aspect-ratio:16/10;overflow:hidden}
+.pano .gorsel img{width:100%;height:100%;object-fit:cover}
+.pano ul{list-style:none;padding:10px 22px 16px}
+.pano li{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px dashed var(--cizgi)}
+.pano li:last-child{border:0}
+.pano li b{font-family:var(--serif);font-size:20px;font-weight:700}
+.pano li small{display:block;color:var(--soluk);font-size:13px;font-family:var(--sans);font-weight:400}
+.pano li span.n{flex:1;border-bottom:1px dotted rgba(246,234,216,.25);transform:translateY(-4px)}
+.pano li span.f{font-weight:800;color:var(--alev);white-space:nowrap}
+.not{margin-top:14px;font-size:13px;color:var(--soluk)}
+@media(min-width:800px){.pano{grid-template-columns:1fr 1.15fr}.pano .gorsel{aspect-ratio:auto;min-height:420px}.pano ul{padding:22px 34px}}
+
+/* ---------- hikâye ---------- */
+.uclu{display:grid;gap:16px;perspective:1200px}
+.egik{position:relative;border-radius:22px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;padding:24px;
+  background:var(--gece2);border:1px solid var(--cizgi);transform-style:preserve-3d;transition:transform .2s ease-out;will-change:transform}
+.egik img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}
+.egik::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(11,20,36,.95))}
+.egik div{position:relative;z-index:1;transform:translateZ(40px)}
+.egik strong{display:block;font-family:var(--serif);font-size:54px;font-weight:900;line-height:1;color:var(--alev)}
+.egik h3{font-family:var(--serif);font-size:24px;margin:6px 0 4px}
+.egik p{color:#d9ccb8;font-size:14px}
+.gir{opacity:0;transform:translateY(50px) rotateX(18deg);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.gir.gorundu{opacity:1;transform:none}
+@media(min-width:800px){.uclu{grid-template-columns:repeat(3,1fr)}.egik{min-height:400px}}
+
+/* ---------- konum ---------- */
+.konum{display:grid;gap:16px}
+.kutu{background:var(--gece2);border:1px solid var(--cizgi);border-radius:22px;padding:26px}
+.kutu h3{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--alev);margin-bottom:10px}
+.kutu p,.kutu a.tel{font-family:var(--serif);font-size:24px;line-height:1.25;font-weight:700}
+.kutu a.tel{display:block}
+.kutu small{display:block;color:var(--soluk);margin-top:8px;font-size:14px}
+.kutu .dugme{margin-top:18px}
+@media(min-width:800px){.konum{grid-template-columns:1.3fr 1fr 1fr}}
+footer{padding:40px 22px 120px;text-align:center;color:var(--soluk);font-size:13px;border-top:1px solid var(--cizgi)}
+footer a{color:var(--krem);font-weight:800}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .gir{opacity:1;transform:none;transition:none}
+  .kaydir::after{animation:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="sekmeler" aria-label="Bölümler">
+  <span class="hap"></span>
+  <a href="#giris">Giriş</a>
+  <a href="#lezzetler">Lezzetler</a>
+  <a href="#menu">Menü</a>
+  <a href="#hikaye">Hikâye</a>
+  <a href="#konum">Konum</a>
+</nav>
+
+<header class="giris" id="giris">
+  <div class="arka"></div>
+  <canvas id="koz"></canvas>
+  <div class="ic">
+    <img class="logo" src="img/logo.jpg" alt="Erciyes Kebap Lahmacun logosu" width="132" height="132">
+    <div class="ust">Hasköy · 2010'dan beri</div>
+    <h1>Haliç'te <em>Kayseri</em> usulü</h1>
+    <p class="alt">Taş fırında lahmacun, közde kebap, kat kat yağlama. Koç Müzesi'nin hemen arkasında.</p>
+    <div class="dugmeler">
+      <a class="dugme ates" href="tel:+902122385836">Ara · 0212 238 58 36</a>
+      <a class="dugme cam" href="#konum">Yol tarifi</a>
+    </div>
+  </div>
+  <div class="kaydir">Kaydır</div>
+</header>
+
+<section class="tunel" id="lezzetler" aria-label="İmza lezzetler">
+  <div class="sahne">
+    <div class="ilerleme" aria-hidden="true"></div>
+    <div class="dunya">
+      <div class="kart"><img src="img/lahmacun.jpg" alt="Taş fırından çıkmış lahmacun" loading="lazy"></div>
+      <div class="kart"><img src="img/yaglama.jpg" alt="Kayseri yağlaması, üstünde yoğurt" loading="lazy"></div>
+      <div class="kart"><img src="img/ocakbasi.jpg" alt="Közün üstünde Adana şişler" loading="lazy"></div>
+      <div class="kart"><img src="img/karisik.jpg" alt="Büyük karışık kebap tepsisi" loading="lazy"></div>
+      <div class="kart"><img src="img/beyti.jpg" alt="Soslu beyti sarma" loading="lazy"></div>
+      <div class="kart"><img src="img/tatli.jpg" alt="Güveçte fırın sütlaç" loading="lazy"></div>
+    </div>
+    <div class="yazi"><div>
+      <span class="no"></span>
+      <h2></h2>
+      <p></p>
+    </div></div>
+  </div>
+</section>
+
+<section class="bolum" id="menu">
+  <div class="ust">Menü</div>
+  <h2 class="baslik">Sofraya <em>ne</em> gelsin?</h2>
+  <p class="aciklama">Her şey siparişle pişer. Paket için Yemeksepeti ve Trendyol Go'dayız; telefonla da sipariş alıyoruz.</p>
+  <div class="kategori" role="tablist"></div>
+  <div class="pano-sarici"><div class="pano" role="tabpanel">
+    <div class="gorsel"><img alt=""></div>
+    <ul></ul>
+  </div></div>
+  <p class="not">Fiyatlar paket servis fiyatlarıdır ve değişebilir. Güncel fiyat için arayın.</p>
+</section>
+
+<section class="bolum" id="hikaye">
+  <div class="ust">Hikâye</div>
+  <h2 class="baslik">Adı <em>dağdan</em>, ateşi ocaktan</h2>
+  <p class="aciklama">Erciyes, Kayseri'nin dağı. Biz de o mutfağı Haliç kıyısına taşıdık: İstanbul'da az bulunan yağlama ve mantı, yanında bildiğiniz kebaplar.</p>
+  <div class="uclu">
+    <article class="egik gir"><img src="img/firin.jpg" alt="" loading="lazy"><div><strong>2010</strong><h3>O günden beri</h3><p>Aynı isim, aynı hamur, aynı ateş.</p></div></article>
+    <article class="egik gir"><img src="img/ocakbasi.jpg" alt="" loading="lazy"><div><strong>Köz</strong><h3>Ocakbaşı</h3><p>Adana, şiş, kanat; hepsi kömürün üstünde, gözünüzün önünde.</p></div></article>
+    <article class="egik gir"><img src="img/mekan.jpg" alt="" loading="lazy"><div><strong>Taş</strong><h3>Fırın</h3><p>Lahmacun ve pide taş fırından, incecik ve sıcak çıkar.</p></div></article>
+  </div>
+</section>
+
+<section class="bolum" id="konum">
+  <div class="ust">Konum</div>
+  <h2 class="baslik">Koç Müzesi'nin <em>arkasındayız</em></h2>
+  <div class="konum">
+    <div class="kutu gir">
+      <h3>Adres</h3>
+      <p>Piripaşa Mah. Müze Sok. No:26/B<br>Hasköy / Beyoğlu</p>
+      <small>Rahmi M. Koç Müzesi arkası</small>
+      <a class="dugme ates" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Erciyes+Kebap+M%C3%BCze+Sok+26%2FB+Hask%C3%B6y+Beyo%C4%9Flu">Haritada aç</a>
+    </div>
+    <div class="kutu gir">
+      <h3>Telefon</h3>
+      <a class="tel" href="tel:+902122385836">0212 238 58 36</a>
+      <a class="tel" href="tel:+902123695777">0212 369 57 77</a>
+      <small>Paket sipariş için arayın</small>
+    </div>
+    <div class="kutu gir">
+      <h3>Saatler</h3>
+      <p>Pzt – Cmt<br>10:00 – 21:00</p>
+      <small>Pazar kapalı</small>
+      <a class="dugme cam" target="_blank" rel="noopener" href="https://www.instagram.com/erciyes.kebap/">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><b>Erciyes Kebap Lahmacun</b> · 2010'dan beri · <a href="tel:+902122385836">0212 238 58 36</a></p>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var azalt = matchMedia("(prefers-reduced-motion: reduce)").matches;
+var $ = function(s,k){return (k||document).querySelector(s)};
+var $$ = function(s,k){return Array.prototype.slice.call((k||document).querySelectorAll(s))};
+var sik = function(v,a,b){return Math.max(a,Math.min(b,v))};
+
+/* ---- menü verisi ---- */
+var MENU = [
+  {ad:"Kayseri", gorsel:"img/yaglama.jpg", u:[
+    ["Kayseri Yağlaması","Kat kat yufka, kıymalı harç, yoğurt","650 TL"],
+    ["Kayseri Mantısı","Minik mantı, sarımsaklı yoğurt, tereyağı","600 TL"]]},
+  {ad:"Kebap", gorsel:"img/karisik.jpg", u:[
+    ["Adana / Urfa","Közde, şişte","500 TL"],
+    ["Izgara Köfte","Lavaş, bulgur pilavı, közleme","500 TL"],
+    ["Ali Nazik","Közlenmiş patlıcanlı yoğurt üstünde","800 TL"],
+    ["Erciyes Karışık","1–2 kişilik karışık ızgara","1.600 TL"],
+    ["Dürümler","Lavaşa sarılı","320 TL"]]},
+  {ad:"Lahmacun & Pide", gorsel:"img/pide.jpg", u:[
+    ["Lahmacun","Taş fırında, incecik","150 TL"],
+    ["Kıymalı Pide","Taş fırından","Sorunuz"],
+    ["Kuşbaşılı Pide","Taş fırından","Sorunuz"]]},
+  {ad:"Tatlı", gorsel:"img/tatli.jpg", u:[
+    ["Künefe","Sıcak servis","300 TL"],
+    ["Fırın Sütlaç","Güveçte","Sorunuz"],
+    ["Kazandibi","Güveçte","Sorunuz"]]}
+];
+var katKutu=$(".kategori"), pano=$(".pano"), panoImg=$(".pano img"), panoUl=$(".pano ul");
+function panoDoldur(i){
+  var k=MENU[i]; panoImg.src=k.gorsel; panoImg.alt=k.ad;
+  panoUl.innerHTML=k.u.map(function(x){return "<li><b>"+x[0]+"<small>"+x[1]+"</small></b><span class='n'></span><span class='f'>"+x[2]+"</span></li>"}).join("");
+}
+MENU.forEach(function(k,i){
+  var b=document.createElement("button"); b.textContent=k.ad; b.setAttribute("role","tab"); b.setAttribute("aria-selected",i===0);
+  b.onclick=function(){
+    if(b.getAttribute("aria-selected")==="true")return;
+    $$("button",katKutu).forEach(function(x){x.setAttribute("aria-selected",x===b)});
+    if(azalt){panoDoldur(i);return}
+    pano.classList.add("don");
+    setTimeout(function(){panoDoldur(i);pano.classList.remove("don")},260);
+  };
+  katKutu.appendChild(b);
+});
+panoDoldur(0);
+
+/* ---- 3D tünel ---- */
+var LEZZET=[
+  ["Taş fırından","Lahmacun","İncecik hamur, bol harç. Fırından çıktığı gibi masaya."],
+  ["Kayseri imzası","Yağlama","Kat kat yufka, arasında kıymalı harç, üstünde yoğurt."],
+  ["Közün üstünde","Ocakbaşı","Adana, tavuk şiş, kanat. Siparişle şişe dizilir."],
+  ["Kalabalık sofraya","Karışık Tepsi","Adana, şiş, köfte, tavuk; yanında içli köfte ve közleme."],
+  ["Soslu, yoğurtlu","Beyti Sarma","Lavaşa sarılır, dilimlenir, sosla buluşur."],
+  ["Güveçte","Fırın Sütlaç","Üstü kızarmış, içi soğuk. Yemeğin en güzel sonu."]
+];
+var tunel=$(".tunel"), dunya=$(".dunya"), kartlar=$$(".kart"), yazi=$(".yazi"),
+    yNo=$(".yazi .no"), yH=$(".yazi h2"), yP=$(".yazi p"), ilerleme=$(".ilerleme");
+var ARA=1000, N=kartlar.length, aktif=-1;
+tunel.style.height=(N*85+60)+"svh";
+LEZZET.forEach(function(){ilerleme.appendChild(document.createElement("i"))});
+var noktalar=$$("i",ilerleme);
+function yaziKoy(i){
+  yNo.textContent=String(i+1).padStart(2,"0")+" · "+LEZZET[i][0]; yH.textContent=LEZZET[i][1]; yP.textContent=LEZZET[i][2];
+  noktalar.forEach(function(n,k){n.classList.toggle("on",k===i)});
+}
+function yaziDegis(i){
+  if(i===aktif)return; var ilk=aktif<0; aktif=i;
+  if(ilk||azalt){yaziKoy(i);return}
+  yazi.classList.add("degis");
+  setTimeout(function(){yaziKoy(aktif);yazi.classList.remove("degis")},220);
+}
+function tunelCiz(){
+  var r=tunel.getBoundingClientRect(), yol=r.height-innerHeight;
+  var p=sik(-r.top/yol,0,1);
+  var kam=p*(N-1)*ARA;
+  var genis=innerWidth>=800;
+  for(var i=0;i<N;i++){
+    var z=-i*ARA+kam;                 // 0 = tam önde
+    var yon=(i%2?1:-1);
+    var uzak=sik(-z/ARA,0,3);         // 0 önde, 1 sıradaki
+    var x=yon*(genis?260:70)*uzak, ry=-yon*(genis?26:20)*sik(uzak,0,1), y=-40*uzak;
+    var op= z>0 ? sik(1-z/380,0,1) : sik(1.25-uzak*0.55,0,1);
+    kartlar[i].style.transform="translate3d("+x+"px,"+y+"px,"+z+"px) rotateY("+ry+"deg) rotateZ("+(yon*uzak*-3)+"deg)";
+    kartlar[i].style.opacity=op;
+    kartlar[i].style.zIndex=String(100-Math.round(Math.abs(z)/10));
+  }
+  yaziDegis(sik(Math.round(p*(N-1)),0,N-1));
+}
+
+/* ---- giriş paralaks ---- */
+var arka=$(".giris .arka"), ic=$(".giris .ic");
+function girisCiz(){
+  var y=scrollY, h=innerHeight; if(y>h*1.2)return;
+  var t=y/h;
+  arka.style.transform="translate3d(0,"+(y*0.25)+"px,0) scale("+(1+t*0.15)+")";
+  ic.style.transform="translate3d(0,"+(y*-0.12)+"px,"+(t*-260)+"px) rotateX("+(t*22)+"deg)";
+  ic.style.opacity=String(sik(1-t*1.3,0,1));
+}
+
+/* ---- sekme takibi ---- */
+var baglar=$$(".sekmeler a"), hap=$(".sekmeler .hap"),
+    hedefler=baglar.map(function(a){return $(a.getAttribute("href"))}), sekme=-1;
+function hapKoy(i){
+  var a=baglar[i]; hap.style.width=a.offsetWidth+"px"; hap.style.transform="translateX("+a.offsetLeft+"px)";
+  baglar.forEach(function(b,k){b.classList.toggle("aktif",k===i)});
+}
+function sekmeCiz(){
+  var orta=innerHeight*0.45, i=0;
+  hedefler.forEach(function(h,k){if(h.getBoundingClientRect().top<=orta)i=k});
+  if(i!==sekme){sekme=i;hapKoy(i)}
+}
+
+/* ---- kaydırma döngüsü ---- */
+var bekle=false;
+function ciz(){bekle=false; if(!azalt){girisCiz()} tunelCiz(); sekmeCiz()}
+function iste(){if(!bekle){bekle=true;requestAnimationFrame(ciz)}}
+addEventListener("scroll",iste,{passive:true});
+addEventListener("resize",function(){sekme=-1;iste()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){sekme=-1;iste()});
+ciz();
+
+/* ---- görününce gir ---- */
+if("IntersectionObserver" in window && !azalt){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("gorundu");io.unobserve(e.target)}})},{threshold:.15});
+  $$(".gir").forEach(function(el,i){el.style.transitionDelay=(i%3*90)+"ms";io.observe(el)});
+}else{$$(".gir").forEach(function(el){el.classList.add("gorundu")})}
+
+/* ---- eğilen kartlar (fare) ---- */
+if(!azalt && matchMedia("(hover:hover)").matches){
+  $$(".egik").forEach(function(el){
+    el.addEventListener("mousemove",function(e){
+      if(!el.classList.contains("gorundu"))return;
+      var r=el.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      el.style.transitionDelay="0ms";
+      el.style.transform="rotateY("+(x*14)+"deg) rotateX("+(-y*14)+"deg)";
+    });
+    el.addEventListener("mouseleave",function(){el.style.transform=""});
+  });
+}
+
+/* ---- köz kıvılcımları ---- */
+var c=$("#koz");
+if(c && !azalt){
+  var g=c.getContext("2d"), W,H,D=Math.min(devicePixelRatio||1,2), P=[];
+  var boyut=function(){W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;g.setTransform(D,0,0,D,0,0)};
+  boyut(); addEventListener("resize",boyut);
+  var yeni=function(bas){return {x:Math.random()*W,y:bas?Math.random()*H:H+10,r:Math.random()*2+.6,v:Math.random()*.7+.25,s:Math.random()*6.28,a:Math.random()*.6+.25}};
+  for(var i=0;i<46;i++)P.push(yeni(true));
+  (function don(t){
+    if(scrollY<innerHeight){
+      g.clearRect(0,0,W,H);
+      for(var i=0;i<P.length;i++){var k=P[i];
+        k.y-=k.v; k.x+=Math.sin(t/900+k.s)*.35;
+        if(k.y<-10)P[i]=k=yeni(false);
+        var f=sik(k.y/H,0,1);
+        g.beginPath(); g.fillStyle="rgba(255,"+Math.round(120+90*f)+",40,"+(k.a*f)+")";
+        g.shadowColor="rgba(255,120,30,.9)"; g.shadowBlur=8; g.arc(k.x,k.y,k.r,0,6.28); g.fill();
+      }
+    }
+    requestAnimationFrame(don);
+  })(0);
+}
+})();
+</script>
+</body>
+</html>
